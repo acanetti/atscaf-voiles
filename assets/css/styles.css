@@ -127,8 +127,8 @@ h1 em { color: #71836d; }
 .join h2 { margin-block: 13px 20px; font-size: 58px; }
 .join-intro > .eyebrow { font-size: 12px; }
 .join-intro > p:not(.eyebrow) { color: var(--muted); font-size: 13px; line-height: 1.8; }
-.join-intro #reglement, .join-intro #reglement + p { margin-top: 16px; }
-.join-intro #reglement + p a, .join-activities-note a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.join-intro #reglement { margin-top: 16px; }
+.join-intro #reglement a, .join-activities-note a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .price { display: flex; align-items: center; justify-content: center; gap: 15px; margin-block: 25px 16px; color: #1e4f91; font-weight: 700; }
 .price strong { font-family: "Segoe UI", Arial, sans-serif; font-size: 46px; font-weight: 700; letter-spacing: -.04em; white-space: nowrap; }
 .price span { font-size: 14px; line-height: 1.7; color: inherit; }
@@ -138,7 +138,7 @@ h1 em { color: #71836d; }
 .step-number { font-family: Georgia,serif; color: #7c8b62; font-size: 20px; }
 .join-step strong { font-size: 13px; font-weight: 600; }
 .join-step > span:nth-child(2) > span { display: block; margin-top: 8px; font-size: 11px; color: var(--muted); line-height: 1.6; }
-.step-arrow { margin-left: auto; font-size: 23px; transition: transform .3s var(--ease); }
+.step-arrow { flex: 0 0 23px; width: 23px; height: 23px; margin-left: auto; transition: transform .3s var(--ease); }
 .join-step:hover { padding-inline: 12px; background: #e8ecd940; }
 .join-step:hover .step-arrow { transform: translate(3px,-3px); }
 .join-activities-note { margin-top: 20px; color: var(--muted); font-size: 13px; line-height: 1.8; }

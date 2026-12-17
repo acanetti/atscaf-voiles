@@ -60,9 +60,10 @@ modification. Actualiser ou retirer cette annonce après l’échéance.
   distinguées : ATSCAF Grand Paris (cotisation séparée) et section voile
   (73 € pour 2026–2027, licence FFVoile incluse), du 1er septembre au 31 août.
   Les deux démarches d’adhésion et le règlement séparé du formulaire sont précisés
-  dans la section adhésion. Une courte note renvoie aux pages des activités pour
-  leurs éventuels frais supplémentaires. Les coordonnées bancaires pour le
-  virement figurent dans cette même section.
+  dans la section adhésion. Les deux liens d’adhésion sont repérés
+  par un crayon de taille fixe (23 × 23 pixels). Une courte note renvoie aux pages des activités pour leurs
+  éventuels frais supplémentaires. Les coordonnées bancaires pour le virement
+  sont à demander au club via le lien de contact sur le règlement.
 - L’ancienne adresse [club.html](./pages/club.html) redirige vers l’accueil
   pour préserver les liens existants.
 - **[Croisière](./pages/croisiere.html)** : présentation de Pandora, Sun Fast 36
